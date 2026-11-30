@@ -1,13 +1,13 @@
 - repo: accessd/tmux-agent-indicator
   description: Visual feedback for AI agent states in pane borders and status bar
   author: accessd
-  stars: 103
+  stars: 104
   added_date: '2026-04-11'
 - repo: samleeney/tmux-agent-status
   description: Show which tmux sessions have AI agents working or idle
   author: samleeney
   added_date: '2026-04-11'
-  stars: 293
+  stars: 294
 - repo: qeesung/tmux-scout
   description: Monitor and navigate Claude Code and Codex sessions
   author: qeesung
@@ -26,12 +26,12 @@
 - repo: Ataraxy-Labs/opensessions
   description: tmux sidebar for coding agents Amp, Claude Code, Codex, and OpenCode with per-thread markers
   author: Ataraxy-Labs
-  stars: 1241
+  stars: 1246
   added_date: "2026-05-19"
 - repo: snirt/agenmux
   description: Monitor AI coding agents in tmux panes with sidebar and status-line views
   author: snirt
-  stars: 69
+  stars: 73
   added_date: "2026-07-24"
 - repo: vieitesss/agent-radar
   description: List and switch between coding agent panes with status and completion notifications
@@ -42,7 +42,7 @@
   description: Agent state on your tmux window tabs. For people who already live in tmux and run coding agents in it.
   author: cburmeister
   added_date: "2026-09-02"
-  stars: 2
+  stars: 3
 - repo: DS-argus/agent-transcript
   description: Read AI agent conversations in your favorite Markdown TUI, right inside tmux
   author: DS-argus
