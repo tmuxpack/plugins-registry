@@ -41,5 +41,5 @@
 - repo: gbrennon/senkai
   description: A version-control and terminal-multiplexing workspace manager, starting with Git and tmux and expanding to Mercurial and screen
   author: gbrennon
-  stars: 11
+  stars: 12
   added_date: "2026-06-28"

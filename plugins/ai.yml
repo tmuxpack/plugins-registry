@@ -1,7 +1,7 @@
 - repo: accessd/tmux-agent-indicator
   description: Visual feedback for AI agent states in pane borders and status bar
   author: accessd
-  stars: 104
+  stars: 107
   added_date: '2026-04-11'
 - repo: samleeney/tmux-agent-status
   description: Show which tmux sessions have AI agents working or idle
