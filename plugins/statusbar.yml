@@ -21,7 +21,7 @@
 - repo: thewtex/tmux-mem-cpu-load
   description: CPU, RAM, and system load monitor
   author: thewtex
-  stars: 1137
+  stars: 1136
   added_date: '2026-02-17'
 - repo: arl/gitmux
   description: Show Git status in the status bar
@@ -106,7 +106,7 @@
 - repo: spywhere/tmux-now-playing
   description: Show currently playing track with controls
   author: spywhere
-  stars: 41
+  stars: 40
   added_date: '2026-02-17'
 - repo: tmux-plugins/tmux-urlview
   description: Quick opening of URLs from terminal
@@ -116,7 +116,7 @@
 - repo: samoshkin/tmux-plugin-sysstat
   description: CPU, memory, swap, load average, and net I/O metrics
   author: samoshkin
-  stars: 173
+  stars: 172
   added_date: '2026-02-17'
 - repo: fabioluciano/tmux-powerkit
   description: Ultimate status bar framework with many widgets

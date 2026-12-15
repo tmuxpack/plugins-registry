@@ -11,12 +11,12 @@
 - repo: Morantron/tmux-fingers
   description: Vimium-like copy and paste hints
   author: Morantron
-  stars: 1491
+  stars: 1493
   added_date: '2026-02-17'
 - repo: fcsonline/tmux-thumbs
   description: Fast copy and paste with Rust-powered hints
   author: fcsonline
-  stars: 1106
+  stars: 1107
   added_date: '2026-02-17'
 - repo: schasse/tmux-jump
   description: Vimium and Easymotion-like navigation
@@ -26,7 +26,7 @@
 - repo: wfxr/tmux-fzf-url
   description: Quick URL opening with fzf
   author: wfxr
-  stars: 744
+  stars: 743
   added_date: '2026-02-17'
 - repo: roosta/tmux-fuzzback
   description: Search scrollback buffer with fzf
@@ -87,7 +87,7 @@
   description: LazyVim-style which-key popup with nested groups and Nord theme
   author: nucc
   added_date: '2026-04-11'
-  stars: 37
+  stars: 38
 - repo: chris-paganon/tmux-cdls
   host: codeberg.org
   description: displays the content of the current directory in a pane with live updates

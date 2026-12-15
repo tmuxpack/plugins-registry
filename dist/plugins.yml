@@ -12,7 +12,7 @@ plugins:
     description: "Visual feedback for AI agent states in pane borders and status bar"
     author: accessd
     category: ai
-    stars: 107
+    stars: 108
     added_date: "2026-04-11"
   - repo: samleeney/tmux-agent-status
     description: "Show which tmux sessions have AI agents working or idle"
@@ -42,13 +42,13 @@ plugins:
     description: "tmux sidebar for coding agents Amp, Claude Code, Codex, and OpenCode with per-thread markers"
     author: Ataraxy-Labs
     category: ai
-    stars: 1246
+    stars: 1248
     added_date: "2026-05-19"
   - repo: snirt/agenmux
     description: "Monitor AI coding agents in tmux panes with sidebar and status-line views"
     author: snirt
     category: ai
-    stars: 73
+    stars: 74
     added_date: "2026-07-24"
   - repo: vieitesss/agent-radar
     description: "List and switch between coding agent panes with status and completion notifications"
@@ -96,7 +96,7 @@ plugins:
     description: "Run Cargo commands from tmux"
     author: naqerl
     category: development
-    stars: 7
+    stars: 8
     added_date: "2026-02-17"
   - repo: AngryMorrocoy/tmux-neolazygit
     description: "Lazygit integration with tmux and neovim"
@@ -138,13 +138,13 @@ plugins:
     description: "Vimium-like copy and paste hints"
     author: Morantron
     category: navigation
-    stars: 1491
+    stars: 1493
     added_date: "2026-02-17"
   - repo: fcsonline/tmux-thumbs
     description: "Fast copy and paste with Rust-powered hints"
     author: fcsonline
     category: navigation
-    stars: 1106
+    stars: 1107
     added_date: "2026-02-17"
   - repo: schasse/tmux-jump
     description: "Vimium and Easymotion-like navigation"
@@ -156,7 +156,7 @@ plugins:
     description: "Quick URL opening with fzf"
     author: wfxr
     category: navigation
-    stars: 744
+    stars: 743
     added_date: "2026-02-17"
   - repo: roosta/tmux-fuzzback
     description: "Search scrollback buffer with fzf"
@@ -228,7 +228,7 @@ plugins:
     description: "LazyVim-style which-key popup with nested groups and Nord theme"
     author: nucc
     category: navigation
-    stars: 37
+    stars: 38
     added_date: "2026-04-11"
   - repo: chris-paganon/tmux-cdls
     description: "displays the content of the current directory in a pane with live updates"
@@ -253,13 +253,13 @@ plugins:
     description: "Persists tmux environment across system restarts"
     author: tmux-plugins
     category: session
-    stars: 13166
+    stars: 13176
     added_date: "2026-02-17"
   - repo: tmux-plugins/tmux-continuum
     description: "Continuous saving of tmux environment"
     author: tmux-plugins
     category: session
-    stars: 4118
+    stars: 4120
     added_date: "2026-02-17"
   - repo: tmux-plugins/tmux-sessionist
     description: "Lightweight session manipulation utilities"
@@ -271,7 +271,7 @@ plugins:
     description: "Session creation with fzf and zoxide"
     author: 27medkamal
     category: session
-    stars: 268
+    stars: 272
     added_date: "2026-02-17"
   - repo: cutbypham/tmux-fzf-session-switch
     description: "Easy session switching with fzf"
@@ -283,13 +283,13 @@ plugins:
     description: "Smart terminal session manager"
     author: joshmedeski
     category: session
-    stars: 2947
+    stars: 2953
     added_date: "2026-02-17"
   - repo: omerxx/tmux-sessionx
     description: "Session manager with zoxide and fuzzy finding"
     author: omerxx
     category: session
-    stars: 1414
+    stars: 0
     added_date: "2026-02-17"
   - repo: MunifTanjim/tmux-suspend
     description: "Suspend local session for nested remote sessions"
@@ -385,7 +385,7 @@ plugins:
     description: "CPU, RAM, and system load monitor"
     author: thewtex
     category: statusbar
-    stars: 1137
+    stars: 1136
     added_date: "2026-02-17"
   - repo: arl/gitmux
     description: "Show Git status in the status bar"
@@ -487,7 +487,7 @@ plugins:
     description: "Show currently playing track with controls"
     author: spywhere
     category: statusbar
-    stars: 41
+    stars: 40
     added_date: "2026-02-17"
   - repo: tmux-plugins/tmux-urlview
     description: "Quick opening of URLs from terminal"
@@ -499,7 +499,7 @@ plugins:
     description: "CPU, memory, swap, load average, and net I/O metrics"
     author: samoshkin
     category: statusbar
-    stars: 173
+    stars: 172
     added_date: "2026-02-17"
   - repo: fabioluciano/tmux-powerkit
     description: "Ultimate status bar framework with many widgets"
@@ -577,13 +577,13 @@ plugins:
     description: "Soothing pastel theme for Tmux"
     author: catppuccin
     category: theme
-    stars: 3225
+    stars: 3228
     added_date: "2026-02-17"
   - repo: dracula/tmux
     description: "Dark theme for Tmux"
     author: dracula
     category: theme
-    stars: 862
+    stars: 861
     added_date: "2026-02-17"
   - repo: nordtheme/tmux
     description: "Arctic north-bluish clean color theme"
@@ -613,7 +613,7 @@ plugins:
     description: "Eight powerline-style theme variants"
     author: wfxr
     category: theme
-    stars: 708
+    stars: 709
     added_date: "2026-02-17"
   - repo: jimeh/tmux-themepack
     description: "Collection of various themes for Tmux"
@@ -625,7 +625,7 @@ plugins:
     description: "Tokyo Night color scheme for Tmux"
     author: janoamaral
     category: theme
-    stars: 584
+    stars: 585
     added_date: "2026-02-17"
   - repo: Nybkox/tmux-ukiyo
     description: "Dark color scheme inspired by Hokusai artwork"
@@ -637,19 +637,19 @@ plugins:
     description: "Solarized color implementation for Tmux"
     author: seebi
     category: theme
-    stars: 1103
+    stars: 1102
     added_date: "2026-02-17"
   - repo: 2KAbhishek/tmux2k
     description: "Customizable powerline status bar framework"
     author: 2KAbhishek
     category: theme
-    stars: 478
+    stars: 479
     added_date: "2026-02-17"
   - repo: semi710/minimal-tmux-status
     description: "Minimal and clean status bar theme"
     author: semi710
     category: theme
-    stars: 275
+    stars: 276
     added_date: "2026-02-17"
   - repo: erikw/tmux-dark-notify
     description: "Auto-switch dark and light mode on macOS"
@@ -685,7 +685,7 @@ plugins:
     description: "Simple and minimalist dot-style status bar theme"
     author: vaaleyard
     category: theme
-    stars: 304
+    stars: 307
     added_date: "2026-02-17"
   - repo: thekylehuang/cole-tmux
     description: "Stationery-inspired minimal theme with vintage earth tones"
@@ -715,13 +715,13 @@ plugins:
     description: "A set of tmux options that should be acceptable to everyone"
     author: tmux-plugins
     category: utility
-    stars: 2238
+    stars: 2239
     added_date: "2026-02-17"
   - repo: tmux-plugins/tmux-yank
     description: "Tmux plugin for copying to system clipboard"
     author: tmux-plugins
     category: utility
-    stars: 3128
+    stars: 3129
     added_date: "2026-02-17"
   - repo: tmux-plugins/tmux-copycat
     description: "Enhanced tmux search with regex support"
@@ -739,13 +739,13 @@ plugins:
     description: "Logging and screen capturing utilities"
     author: tmux-plugins
     category: utility
-    stars: 1264
+    stars: 1265
     added_date: "2026-02-17"
   - repo: tmux-plugins/tmux-sidebar
     description: "Directory tree sidebar for navigation"
     author: tmux-plugins
     category: utility
-    stars: 667
+    stars: 666
     added_date: "2026-02-17"
   - repo: tmux-plugins/tmux-fpp
     description: "Quick opening of file paths in editor"
@@ -757,7 +757,7 @@ plugins:
     description: "Clipboard copy and fzf completions from output"
     author: laktak
     category: utility
-    stars: 1162
+    stars: 1163
     added_date: "2026-02-17"
   - repo: NHDaly/tmux-better-mouse-mode
     description: "Better mouse scroll and click configuration"
@@ -787,7 +787,7 @@ plugins:
     description: "Tiling window manager keybindings"
     author: 2KAbhishek
     category: utility
-    stars: 88
+    stars: 87
     added_date: "2026-02-17"
   - repo: rickstaa/tmux-notify
     description: "Notify when long-running processes finish"
@@ -895,7 +895,7 @@ plugins:
     description: "Interactive script playbooks for the terminal"
     author: laktak
     category: utility
-    stars: 178
+    stars: 180
     added_date: "2026-02-17"
   - repo: loichyan/tmux-toggle-popup
     description: "Create toggleable popup windows"
@@ -949,7 +949,7 @@ plugins:
     description: "Raycast-style fast and scriptable command palette for tmux"
     author: eduwass
     category: utility
-    stars: 415
+    stars: 418
     added_date: "2026-05-19"
   - repo: Yahddyyp/tmux-simple-renamers
     description: "Simple window and session renamer integrated with sesh and fzf"

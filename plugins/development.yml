@@ -21,7 +21,7 @@
 - repo: naqerl/tmux-cargo
   description: Run Cargo commands from tmux
   author: naqerl
-  stars: 7
+  stars: 8
   added_date: '2026-02-17'
 - repo: AngryMorrocoy/tmux-neolazygit
   description: Lazygit integration with tmux and neovim
