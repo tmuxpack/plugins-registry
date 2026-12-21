@@ -1,17 +1,17 @@
 - repo: tmux-plugins/tmux-resurrect
   description: Persists tmux environment across system restarts
   author: tmux-plugins
-  stars: 13176
+  stars: 13178
   added_date: '2026-02-17'
 - repo: tmux-plugins/tmux-continuum
   description: Continuous saving of tmux environment
   author: tmux-plugins
-  stars: 4120
+  stars: 4123
   added_date: '2026-02-17'
 - repo: tmux-plugins/tmux-sessionist
   description: Lightweight session manipulation utilities
   author: tmux-plugins
-  stars: 475
+  stars: 474
   added_date: '2026-02-17'
 - repo: 27medkamal/tmux-session-wizard
   description: Session creation with fzf and zoxide
@@ -21,17 +21,17 @@
 - repo: cutbypham/tmux-fzf-session-switch
   description: Easy session switching with fzf
   author: cutbypham
-  stars: 97
+  stars: 96
   added_date: '2026-02-17'
 - repo: joshmedeski/sesh
   description: Smart terminal session manager
   author: joshmedeski
-  stars: 2953
+  stars: 2965
   added_date: '2026-02-17'
 - repo: omerxx/tmux-sessionx
   description: Session manager with zoxide and fuzzy finding
   author: omerxx
-  stars: 0
+  stars: 1420
   added_date: '2026-02-17'
 - repo: MunifTanjim/tmux-suspend
   description: Suspend local session for nested remote sessions
