@@ -48,3 +48,6 @@
   author: DS-argus
   stars: 0
   added_date: "2026-09-29"
+- repo: bockets/tmux-agent-usage
+  description: Show how much is left of your Claude Code, Codex and Antigravity subscription limits in the status bar
+  author: bockets
