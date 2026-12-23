@@ -31,7 +31,7 @@
 - repo: snirt/agenmux
   description: Monitor AI coding agents in tmux panes with sidebar and status-line views
   author: snirt
-  stars: 73
+  stars: 74
   added_date: "2026-07-24"
 - repo: vieitesss/agent-radar
   description: List and switch between coding agent panes with status and completion notifications
@@ -51,3 +51,5 @@
 - repo: bockets/tmux-agent-usage
   description: Show how much is left of your Claude Code, Codex and Antigravity subscription limits in the status bar
   author: bockets
+  stars: 0
+  added_date: "2026-12-23"
